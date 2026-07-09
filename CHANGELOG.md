@@ -16,6 +16,7 @@ We manage release notes in this file instead of the paginated Github Releases Pa
   <summary>Table of Contents</summary>
 
 - [React Router Releases](#react-router-releases)
+  - [v8.2.1](#v821)
   - [v8.2.0](#v820)
     - [Web Streams Default Server Entry](#web-streams-default-server-entry)
   - [v8.1.0](#v810)
@@ -108,6 +109,16 @@ We manage release notes in this file instead of the paginated Github Releases Pa
   - [v7.0.0](#v700)
 
 </details>
+
+## v8.2.1
+
+Date: 2026-07-09
+
+### Patch Changes
+
+- `react-router` - Fix server crash (`TypeError: Invalid state: Unable to enqueue`) when a request is aborted while the RSC HTML stream has a pending flush — `injectRSCPayload` now handles cancellation of its readable side, clears the pending flush, and cancels the underlying RSC payload stream ([#15286](https://github.com/remix-run/react-router/pull/15286))
+
+**Full Changelog**: [`v8.2.0...v8.2.1`](https://github.com/remix-run/react-router/compare/react-router@8.2.0...react-router@8.2.1)
 
 ## v8.2.0
 

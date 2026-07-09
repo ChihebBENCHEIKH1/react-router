@@ -1,5 +1,11 @@
 # `react-router`
 
+## v8.2.1
+
+### Patch Changes
+
+- Fix server crash (`TypeError: Invalid state: Unable to enqueue`) when a request is aborted while the RSC HTML stream has a pending flush — `injectRSCPayload` now handles cancellation of its readable side, clears the pending flush, and cancels the underlying RSC payload stream ([#15286](https://github.com/remix-run/react-router/pull/15286))
+
 ## v8.2.0
 
 ### Patch Changes
